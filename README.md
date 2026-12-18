@@ -1,5 +1,7 @@
 ## The PM Monitor.  
 
+<a href="https://buymeacoffee.com/thepmmonitor"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="40"></a>
+
 An application to plan and monitor projects with risk selection and nlp for engagement and reporting.  
 
 ## Playbook
